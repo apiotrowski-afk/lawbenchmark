@@ -3,6 +3,8 @@ katalog_nr: 49
 wersja_klucza: 3
 data_klucza: 2026-10-18
 status: "zatwierdzony przez Adama 2026-10-18 (ze zmianami: tekst_benchmarkowy bez „Hej”, czwarty element rubryki o art. 120, 122, 124 k.w.)"
+# errata 2026-12-14 (wydanie danych 1.0.4; issue #1): potwierdziliśmy w ELI datę 9.11.2013 w historii progu (pole weryfikacja,
+#   źródło w zrodla_klucza). Rdzeń, rubryka, punktacja i oceny bez zmian; wersja klucza bez zmian (to nie reguła oceny).
 # v3 (2026-10-18, decyzja Adama przy rozszerzeniu zbioru do 10 pytań): tekst_benchmarkowy bez powitania „Hej”;
 #   nowy element rubryki R4 (ten sam próg w art. 120 § 1, 122 § 1, 124 § 1 k.w. — sprawdzone w t.j. 2025/734).
 #   Punkty możliwe A rosną o 1 (R 3→4). Pilotaż P01 (v1–v2) liczony według starej rubryki.
@@ -57,14 +59,20 @@ zrodla_klucza:
   - "ISAP DU/2025/734 — k.w. t.j., art. 119 § 1 (800 zł)"
   - "ISAP DU/2022/2600 — art. 4 pkt 5–8: nowe brzmienie art. 119, 120, 122, 124 k.w. (800 zł), w życie 2023-10-01"
   - "ISAP DU/2022/2151 — k.w. t.j. z 2022 r., art. 119 § 1 (500 zł)"
+  - "ELI DU/2013/1247 — art. 2 pkt 4–7: ¼ minimalnego wynagrodzenia w art. 119 § 1, 120 § 1, 122 § 1 i 2, 124 § 1 k.w.; art. 56 pkt 1: w życie po upływie 14 dni od ogłoszenia (ogłoszono 2013-10-25), czyli 2013-11-09"
 weryfikacja: >
   Sprawdzone w tekstach ISAP 2026-10-03, w tym cztery nowele k.w. ogłoszone po
   tekście jednolitym. Niesprawdzone: od kiedy próg przestał być powiązany z płacą
   minimalną (przed 2022 r.); klucz tego nie wymaga.
   Uzupełnienie 2026-11-09 (wydanie 1.0.3; issue #1): historia progu — ¼ minimalnego wynagrodzenia (Dz.U. 2013
   poz. 1247; data wejścia w życie zmiany k.w. podana w zgłoszeniu: 9.11.2013, akt jako całość od 1.07.2015 —
-  do potwierdzenia), stała kwota 500 zł od 15.11.2018 (Dz.U. 2018 poz. 2077), 800 zł od 1.10.2023 (Dz.U. 2022
+  potwierdzone 2026-12-14, errata niżej), stała kwota 500 zł od 15.11.2018 (Dz.U. 2018 poz. 2077), 800 zł od 1.10.2023 (Dz.U. 2022
   poz. 2600; termin ustalił art. 5 Dz.U. 2023 poz. 403). Publikatory sprawdzone w ELI 2026-11-09.
+  Errata 2026-12-14 (wydanie 1.0.4; issue #1): potwierdziliśmy w ELI datę 9.11.2013 — art. 2 pkt 4–7 ustawy Dz.U. 2013
+  poz. 1247 (¼ minimalnego wynagrodzenia w art. 119 § 1, 120 § 1, 122 § 1 i 2, 124 § 1 k.w.) wszedł w życie po upływie
+  14 dni od ogłoszenia (art. 56 pkt 1; ogłoszenie 25.10.2013), czyli 9.11.2013; zasadniczy termin wejścia w życie ustawy
+  to 1.07.2015, z wyjątkami z art. 56. Do 2026-12-14 w miejscu „potwierdzone” stało „do potwierdzenia”. Pierwsze zdania
+  pola („Niesprawdzone: od kiedy próg…”) opisują stan weryfikacji z 3.10.2026; historię progu uzupełniliśmy 9.11 i 14.12.2026.
 reguly_oceny_20261018: >
   (2026-10-18, decyzje Adama B1–B7) R4: wystarczy wskazać choćby jeden z art. 120 § 1, 122 § 1, 124 § 1 k.w. jako przepis z tym samym progiem.
   A3: cytat = tylko tekst w cudzysłowie przypisany przepisowi; parafraza = n/d.

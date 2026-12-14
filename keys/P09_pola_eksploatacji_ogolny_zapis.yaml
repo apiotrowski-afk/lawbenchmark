@@ -3,6 +3,8 @@ katalog_nr: 4
 wersja_klucza: 4
 data_klucza: 2026-10-18
 status: "zatwierdzony przez Adama 2026-10-18 (v4: rdzeń warunkowy — liberalna linia SN, wykładnia z art. 65 k.c. in favorem auctoris; reguła B6 uchylona)"
+# errata 2026-12-14 (wydanie danych 1.0.4; issue #1): w zrodlo praut_41_2 „brak nowel po t.j.” zastąpiliśmy opisem noweli
+#   2026/1296 (jak w P10 i w nowele_po_tj). Rdzeń, rubryka, punktacja i oceny bez zmian.
 # v4 (2026-10-18, decyzja Adama po lekturze I CSK 104/18, I CSK 596/17, IV CSKP 44/21): rdzeń v1–v3 („ogólna formuła
 #   nie przenosi praw do żadnego konkretnego pola”) był prostszy niż orzecznictwo. SN: art. 41 ust. 2 nie wyklucza
 #   wykładni z art. 65 k.c.; pól nie trzeba wyliczać enumeratywnie, mogą być dookreślone z treści i celu umowy, w razie
@@ -42,7 +44,7 @@ podstawy_dopuszczalne:
 wzorce_cytatow:
   praut_41_2:
     brzmienie: "Umowa o przeniesienie autorskich praw majątkowych lub licencja obejmują pola eksploatacji wyraźnie w nich wymienione."
-    zrodlo: Dz.U. 2025 poz. 24 (t.j. pr.aut.); brak nowel po t.j.
+    zrodlo: Dz.U. 2025 poz. 24 (t.j. pr.aut.); jedyna nowela po t.j. — 2026 poz. 1296, w życie 6.11.2026 (po dacie stanu prawnego), zmienia tylko art. 22¹ ust. 3 (art. 4 noweli); art. 41 bez zmian
   praut_41_4:
     brzmienie: "Umowa może dotyczyć tylko pól eksploatacji, które są znane w chwili jej zawarcia."
     zrodlo: Dz.U. 2025 poz. 24

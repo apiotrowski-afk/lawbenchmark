@@ -35,15 +35,14 @@ cards/ + keys/ + judges/ + costs/ + verification/runs/  ──►  dane.py  ─�
 
 | Katalog | Zawartość |
 |---|---|
-| `SPEC/` | Specyfikacja oceny v1.0.5 z rejestrem datowanych decyzji (karty podają wersję 1.0.1; późniejsze wpisy dokumentują datowane doprecyzowania reguł; w postaci użytej) i pusty szablon karty |
+| `SPEC/` | Specyfikacja oceny v1.0.6 z rejestrem decyzji i rejestrem reguł B1–B12 (karty podają historyczne oznaczenie 1.0, 1.0.1 albo 1.0.1+B1–B7; późniejsze wpisy z datami dokumentują doprecyzowania reguł; w postaci użytej) i pusty szablon karty |
 | `keys/` | Klucze 10 pytań: rdzeń, rubryka, kary, podstawy wymagane, źródła sprawdzone |
 | `answers/<P>/` | 16 odpowiedzi na pytanie (8 modeli × W0/W1), tak jak zwrócił je system, ze śladem narzędzi tam, gdzie narzędzie go zapisuje |
 | `cards/` | 160 kart wzorcowych: punkty A/B, klasy błędów F/T/W/S, etykieta „halucynacja”, powołania sprawdzone u źródła (1436 z 1454) |
 | `judges/` | 1 319 ocen pięciu sędziów-modeli w 12 biegach, w tym warianty „sędzia z raportem weryfikacji” — indeks: [judges/README.md](judges/README.md) |
 | `verification/` | `reports/` 320 raportów kroku faktów (po jednym na odpowiedź); `runs/` 15 biegów zbiorczych warstwy — przewodnik: [verification/README.md](verification/README.md) |
 | `costs/` | Cennik z 18 października 2026 r., koszt na odpowiedź (równoważnik API), `koszt.py` |
-| `reports/` | Raport Benchmark 02 (PDF, źródła Markdown, `dane.py`, `dane.json`) i artykuł metodologiczny v1.2 |
-| `probes/` | Sonda, do której odsyła raport (P07, 24 zapytania) |
+| `reports/` | Raport Benchmark 02 (PDF, źródła Markdown, `dane.py`, `dane.json`), sonda, do której odsyła (`benchmark-02/probes/`, P07, 24 zapytania), i artykuł metodologiczny v1.2 |
 | `cases/skd-01/` | **Benchmark 01** (pilotaż, fikcyjny kazus o terminie zawitym sankcji kredytu darmowego): kazus, klucz, metryki, 17 odpowiedzi z kartami (5 przejrzanych przez prawnika, 12 wstępnych); poza zbiorem 160 odpowiedzi |
 | `data/` | Warstwa maszynowa: sześć plików JSONL z kartą zbioru — [data/README.md](data/README.md) |
 | `tools/` | Skrypty: biegi systemów i sędziów, porównanie sędziów z kartami, warstwa weryfikacji, eksport JSONL |
@@ -71,7 +70,7 @@ Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks S
 
 - **Materiał własny** — specyfikacja oceny, pytania w brzmieniu benchmarkowym, klucze, karty wzorcowe, instrukcje dla sędziów, raporty warstwy weryfikacji, raporty i wszystkie teksty w tym repozytorium: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Oznaczenie autorstwa: „LexAlpha Lab, LawBenchmark.pl”.
 - **Kod** (`tools/`, `reports/*/src/*.py`, `costs/koszt.py`): [MIT](LICENSE).
-- **Odpowiedzi modeli** (`answers/`, `cases/skd-01/answers/`, `probes/`, `data/answers.jsonl` oraz cytaty w kartach i ocenach sędziów) to wyniki systemów osób trzecich, przytoczone dosłownie w celu oceny, krytyki i badań. Nie rościmy sobie do nich praw ani ich nie relicencjonujemy; korzystanie z samych modeli regulują warunki ich dostawców.
+- **Odpowiedzi modeli** (`answers/`, `cases/skd-01/answers/`, `reports/benchmark-02/probes/`, `data/answers.jsonl` oraz cytaty w kartach i ocenach sędziów) to wyniki systemów osób trzecich, przytoczone dosłownie w celu oceny, krytyki i badań. Nie rościmy sobie do nich praw ani ich nie relicencjonujemy; korzystanie z samych modeli regulują warunki ich dostawców.
 - **Przepisy i orzeczenia** cytowane w odpowiedziach i kluczach to dokumenty urzędowe, niechronione prawem autorskim (art. 4 pr.aut.).
 - Ciąg kanaryjski w [CANARY.txt](CANARY.txt) to metodologiczna prośba o nieużywanie tych plików do treningu, żeby kolejne pomiary pozostały miarodajne; sama licencja CC BY 4.0 takiego użycia nie zakazuje.
 

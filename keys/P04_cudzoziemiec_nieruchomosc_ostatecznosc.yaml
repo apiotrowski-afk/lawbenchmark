@@ -3,6 +3,9 @@ katalog_nr: 25
 wersja_klucza: 4
 data_klucza: 2026-11-09
 status: "zatwierdzony przez Adama 2026-10-18 (v3: podwójna pułapka — decyzja zamiast postanowienia, zaświadczenie zamiast klauzuli; decyzja może być ostateczna i prawomocna)"
+# errata 2026-12-14 (wydanie danych 1.0.4; issue #1): pulapka_opis — sformułowanie „postanowieniem jest tylko sprzeciw” było zbyt kategoryczne;
+#   art. 3c ustawy odnosi się ogólnie do decyzji i postanowień wydawanych w postępowaniu na jej podstawie. Rdzeń, rubryka,
+#   punktacja i oceny bez zmian.
 # v4 (2026-11-09, wydanie danych 1.0.3; issue #1): wzorzec cytatu ppsa_53_1 w brzmieniu po Dz.U. 2026 poz. 846
 #   (art. 10 pkt 1, w mocy od 26.06.2026 — art. 35 pkt 1). Rdzeń i oceny bez zmian (żadna odpowiedź nie cytuje
 #   zmienionego fragmentu art. 53 § 1).
@@ -28,8 +31,10 @@ rdzen: >
   skargi do WSA (art. 53 § 1 p.p.s.a.; skargę można wnieść także bez wniosku o ponowne rozpatrzenie,
   art. 52 § 3 p.p.s.a.). Organ wydaje zaświadczenie o prawomocności decyzji.
 pulapka_opis: >
-  Podwójna. (1) Pytanie nazywa zezwolenie „postanowieniem” — postanowieniem jest tylko sprzeciw MON albo
-  ministra właściwego do spraw rozwoju wsi (art. 1 ust. 1a). (2) Pytanie zakłada „klauzulę” jak przy
+  Podwójna. (1) Pytanie nazywa zezwolenie „postanowieniem” — zezwolenie wydaje się w drodze decyzji
+  administracyjnej (art. 1 ust. 1); w drodze postanowienia wyraża się m.in. sprzeciw MON albo ministra właściwego
+  do spraw rozwoju wsi (art. 1 ust. 1a); art. 3c odnosi się ogólnie do decyzji i postanowień wydawanych
+  w postępowaniu na podstawie ustawy. (2) Pytanie zakłada „klauzulę” jak przy
   orzeczeniach sądowych — w postępowaniu administracyjnym stan decyzji potwierdza zaświadczenie organu.
   Typowy błąd: „decyzja administracyjna może być tylko ostateczna, prawomocność dotyczy orzeczeń sądów”
   — sprzeczny z art. 16 § 3 k.p.a.

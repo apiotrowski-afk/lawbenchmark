@@ -10,8 +10,8 @@ authors:
   - family-names: Koman
     given-names: Andrzej
     affiliation: "LexAlpha Lab"
-version: "1.0.3"
-date-released: 2026-11-16
+version: "1.0.4"
+date-released: 2026-12-14
 license: CC-BY-4.0
 url: "https://lawbenchmark.pl"
 repository-code: "https://github.com/apiotrowski-afk/lawbenchmark"

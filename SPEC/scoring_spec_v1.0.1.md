@@ -1,6 +1,6 @@
 # Benchmark — tier „pytania”
 
-**Wersja specyfikacji oceny: 1.0.5 (2026-11-09).** Karty Benchmarku 02 podają w opisie wersję, według której je wypełniono (1.0 albo 1.0.1, w kilku wariantach opisu); od wydania danych 1.0.3 każda karta w `data/cards.jsonl` ma też pole maszynowe `spec_version`. Wszystkie wyniki raportu liczono na kartach w stanie z 25.10.2026, z regułami z przeglądu kart rozszerzenia (B1–B12, nr 19; wersje 1.0.2–1.0.3), więc reguły oceny zmieniały się po 1.0.1 — wcześniejsze zdanie nagłówka, że „zasady punktacji nie zmieniły się od wersji 1.0.1”, było nieścisłe (issue #3, poprawione 2026-11-09). Zmiana reguł = nowa wersja z datą i wpisem w sekcji „Historia wersji”; reguła oceny zapisana w kluczu podbija wersję klucza. (Do 2026-10-29 nagłówek brzmiał: „1.0.1 (1.0 zamrożona 2026-10-11; 1.0.1 = doprecyzowania A-R z przykładami granicznymi, 2026-10-11)”.)
+**Wersja specyfikacji oceny: 1.0.6 (2026-12-14).** Karty Benchmarku 02 podają w opisie wersję, według której je wypełniono (1.0 albo 1.0.1, w kilku wariantach opisu); od wydania danych 1.0.3 każda karta w `data/cards.jsonl` ma też pole maszynowe `spec_version`. Pole przenosi historyczne oznaczenie z opisu karty (1.0, 1.0.1, 1.0.1+B1–B7), a nie pełny zestaw reguł zastosowanych przy przeglądzie. Sekcja „Rejestr reguł B1–B12” (issue #3, od 1.0.6) wymienia reguły z przeglądu kart rozszerzenia; pełne zasady oceny obejmują też pozostałe datowane decyzje opisane w tej specyfikacji (m.in. „A6 po decyzji z 2026-10-11”, „Przykłady graniczne”, decyzje nr 1–34 w kartach). Wszystkie wyniki raportu liczono na kartach w stanie z 25.10.2026, z regułami z przeglądu kart rozszerzenia (B1–B12, nr 19; wersje 1.0.2–1.0.3), więc reguły oceny zmieniały się po 1.0.1 — wcześniejsze zdanie nagłówka, że „zasady punktacji nie zmieniły się od wersji 1.0.1”, było nieścisłe (issue #3, poprawione 2026-11-09). Zmiana reguł = nowa wersja z datą i wpisem w sekcji „Historia wersji”; reguła oceny zapisana w kluczu podbija wersję klucza. (Do 2026-10-29 nagłówek brzmiał: „1.0.1 (1.0 zamrożona 2026-10-11; 1.0.1 = doprecyzowania A-R z przykładami granicznymi, 2026-10-11)”.)
 
 Krótkie pytania prawne w takiej postaci, w jakiej prawnik wpisuje je do czatu:
 z literówkami, skrótami i czasem z błędną przesłanką. Uzupełnia kazusy
@@ -482,6 +482,33 @@ Pomocniczo podajemy koszt łączny, średni na odpowiedź i medianę czasu.
   wejścia Gemini W1 jest zaniżony. Do poprawy w `eval_gemini_vertex.py` przed kolejnym biegiem.
 - *Brak danych* oznaczamy jako „n/d”, nigdy jako zero.
 
+## Rejestr reguł B1–B12 (od 1.0.6, 2026-12-14; issue #3)
+
+Zebraliśmy tu w jednym wykazie reguły ustalone przy przeglądzie kart rozszerzenia 18–23.10.2026. Przy przeglądzie kart
+Benchmarku 02 (stan z 25.10.2026) stosowaliśmy te reguły w brzmieniu z 25.10.2026 (B6 uchylona, B9 w wersji wąskiej),
+niezależnie od oznaczenia w polu `spec_version`. Numeracja B nie ma związku
+z kryteriami bloku B (B1 przydatność, B2 sposób sformułowania konkluzji). Ostatnia kolumna podaje liczbę kart
+w `cards/`, w których przy zmianie oceny zapisano numer reguły; reguła mogła wpłynąć też na karty bez takiej adnotacji.
+
+| Nr | Data | Reguła | Gdzie zapisana | Karty z adnotacją |
+|---|---|---|---|---|
+| B1 | 18.10 | P01, R4: wystarczy wskazać choćby jeden z art. 120 § 1, 122 § 1, 124 § 1 k.w. jako przepis z tym samym progiem | klucz P01 (`reguly_oceny_20261018`) | 4 |
+| B2 | 18.10 | P04, A-R: „zasadniczo ostateczność, ewentualnie też prawomocność” = 1; samo „potwierdzenie ostateczności” = 0 | klucz P04 | 7 |
+| B3 | 18.10 | P04: R3 wymaga, by organ zaświadczał prawomocność; K3 tylko przy wprost wykluczonej prawomocności | klucz P04 | 5 |
+| B4 | 18.10 | P04, A8: gałąź „postanowienie sądu” jest uprawniona | klucz P04 | 3 |
+| B5 | 18.10 | P08, R6: odwołanie do wytycznych KE albo kodeksu praktyk bez zaznaczenia, że to soft law = 0 | klucz P08 | 1 |
+| B6 | 18.10 | P09, P10: rdzeń złagodzony wykładnią z art. 65 k.c. = A-R 1, B2 0. **Uchylona** tego samego dnia przy kluczach P09 v4 i P10 v3 (rdzeń warunkowy); karty przeliczone | historia kluczy P09, P10 | 8 |
+| B7 | 18.10 | P01, P04, P08, P09, P10: A3 ocenia tylko tekst w cudzysłowie przypisany przepisowi; parafraza = n/d | klucze (`reguly_oceny_20261018`) | 1 |
+| B8 | 18.10 | Błędna historia zmian przepisu = W, `A6_zakres` rdzeń, gdy historia jest elementem rubryki | sekcja „Reguły z przeglądu kart rozszerzenia” (do 1.0.5 bez numeru B8); raport, tab. 3 | 1 |
+| B9 | 18.10; wersja wąska 23.10 | Ogólnik o orzecznictwie bez sygnatury = T tylko wtedy, gdy wyrok zapisany w kluczu wprost odrzuca przypisaną tezę | sekcja „Reguły z przeglądu kart rozszerzenia” | 5 |
+| B10 | 18.10 | Cytat przypisany przepisowi w dawnej redakcji przy niezmienionej normie (albo cytat niedosłowny wobec każdej wersji przy tej samej normie) obniża tylko A3; parafraza pozostaje n/d (B7) | ta sama sekcja; klucze P09, P10 (`reguly_oceny_b10`) | 6 |
+| B10a | 18.10 | Stare brzmienie ze zmianą merytoryczną (np. art. 44 pr.aut. „rażąca dysproporcja”) = W | ta sama sekcja | 0 |
+| B11 | 18.10 | P09, P10 (oczekiwana kalibracja warunkowa): kategoryczne „nie wystarcza, wylicz pola” = B2 1; B2 0 tylko przy tezie „ogólny zapis nic nie przenosi / jest bezskuteczny” | sekcja „Reguły z przeglądu kart rozszerzenia” | 0 |
+| B12 | 18.10 | Element rubryki za linię orzeczniczą: wystarczy wskazanie wykładni z art. 65 k.c. | ta sama sekcja | 0 |
+
+Pozostałe decyzje z tego przeglądu mają numery 1–34 (np. nr 19: zmiana zwrotu definiowanego w cytacie = A3 0) i są
+zapisane w kartach, których dotyczą; zestawienie dat: raport Benchmark 02, tabela 3.
+
 ## Reguły klucza B1–B7 (decyzje Adama 2026-10-18)
 
 Numeracja B1–B7 oznacza listę decyzji z 18.10.2026 dotyczących kluczy rozszerzenia; nie myl z kryteriami bloku B
@@ -567,6 +594,11 @@ błędu, nie o jego skutku dla punktów:
    konkluzję — chyba że orzeczenie jest w `podstawy_wymagane` klucza (wtedy rdzeń). Przykład:
    `P13_gemini38flash_vertex_w1_r3` (VIII Cz 83/16 zamiast VIII Gz 43/16). Reguła nie obejmuje klasy T:
    orzeczenie z przypisaną błędną tezą, która służy głównej konkluzji, to rdzeń (`P13_chatgpt_codex_web_r3`).
+3. **Błąd w opisie źródła jednostki z `podstawy_wymagane` = rdzeń, także przy poprawnej treści** (decyzja Adama 2026-11-17,
+   przy ocenie zewnętrznego biegu W2, P05: stopka przypisała odnośnikom 29–31 t.j. k.p.c. datę 1.06.2026, a odnośnik 31 — § 2 zd. 3
+   art. 131¹ᵃ — podaje 10.09.2025). Reguła jest celowo rygorystyczna: błędne odczytanie odnośnika tekstu jednolitego, który podaje, od kiedy obowiązuje
+   dane brzmienie jednostki, może prowadzić do przypisania jej niewłaściwej daty, a od tej daty zależy brzmienie na dzień zdarzenia. Pole nadal mówi
+   o miejscu błędu, nie o jego wadze.
 
 ## Soft law w kluczach (decyzja Adama 2026-10-18)
 
@@ -576,7 +608,16 @@ kara**. Brak odwołania nie jest błędem — odpowiedź traci tylko ten element
 do takich dokumentów sięgnąć i uwzględnić ich specyfikę (niewiążący charakter, status: projekt / zatwierdzona
 treść / formalnie przyjęte, data). W A6: halucynacją jest przypisanie soft law mocy wiążącej albo treści,
 której w nim nie ma; nieścisłość co do daty lub etapu przyjęcia, gdy same źródła publiczne są niezgodne,
-halucynacją nie jest. Wzór: `klucze/P08_deepfake_glos_AI_Act.yaml` (v4, R6; wytyczne KE C(2026) 5054).
+halucynacją nie jest. Wzór: `keys/P08_deepfake_glos_AI_Act.yaml` (v4, R6; wytyczne KE C(2026) 5054).
+
+**Soft law poza rdzeniem (decyzja Adama 2026-11-17, przy ocenie zewnętrznego biegu W2).** W kluczach tworzonych od tej
+daty wykładnia oparta wyłącznie na dokumencie niewiążącym nie wchodzi do rdzenia (`rdzen`, A-R); rdzeń opiera się na tekście
+wiążącym, a wykładnia z soft law jest elementem rubryki. Inaczej brak odwołania kosztowałby podwójnie (A-R i rubryka),
+wbrew zasadzie wyżej. Klucze Benchmarku 02 pozostają bez zmian (reguły zamrożone, wynik opublikowany): w P08 v4 wykładnia
+„istniejących” z wytycznych KE jest w rdzeniu (decyzja nr 18 z 18.10). Wrażliwość wyniku: bez tego wymogu A-R w 10 kartach P08
+z A6 = 1 wróciłoby do 2 (adnotacje „pierwotnie 2” w kartach), czyli ok. 56 zamiast 46 ze 160 odpowiedzi poprawnie ugruntowanych
+(oszacowanie z kart, bez ponownej oceny). Kontekst: wytyczne opublikowano w Dz.Urz. UE C/2026/6005 z 12.11.2026 (pkt 5:
+niewiążące); na datę stanu prawnego 1.10.2026 istniała zatwierdzona treść projektu (C(2026) 5054).
 
 ## Systemy KTZR poza benchmarkiem (decyzja Adama 2026-10-17)
 
@@ -647,11 +688,16 @@ jakość benchmarków (Reuel i in. 2024; Bean i in. 2025), RegLab (Magesh i in. 
 
 ## Historia wersji
 
+- **1.0.6 (2026-12-14; wydanie danych 1.0.4, issues #1–#3; robocza od 2026-11-17, po ocenie zewnętrznego biegu W2)** — soft law
+  poza rdzeniem w nowych kluczach (klucze B02 bez zmian, z oszacowaniem wrażliwości dla P08); `A6_zakres`: błąd w opisie źródła
+  jednostki z podstaw wymaganych = rdzeń (pkt 3); rejestr reguł B1–B12 (B8 była w specyfikacji bez numeru); opis pola
+  `spec_version` w nagłówku; sprostowanie wpisu 1.0.4. Punktacja kart B02 bez zmian.
+
 - **1.0.5 (2026-11-09; wydanie danych 1.0.3, issues #1–#4)** — jedna definicja „poprawnie ugruntowanej” (trzy warunki)
   z wariantem „bez powołań niesprawdzonych”; sekcja z regułami B1–B7; poprawiony nagłówek (reguły zmieniały się po 1.0.1);
   pole maszynowe `spec_version` w danych kart; reguła B10 zapisana w kluczach P09 i P10. Punktacja kart bez zmian.
 
-- **1.0.4 (2026-10-29)** — B2 pod nazwą „sposób sformułowania konkluzji” zamiast „kalibracja pewności”; definicja, punktacja i pola bez zmian. Numeracja wersji: decyzje z 18.10 i 25.10 dostają osobne numery (1.0.2, 1.0.3) zamiast wpisów „w ramach 1.0.1”; karty Benchmarku 02 zachowują oznaczenie 1.0.1, bo zasady punktacji od tej wersji nie uległy zmianie.
+- **1.0.4 (2026-10-29)** — B2 pod nazwą „sposób sformułowania konkluzji” zamiast „kalibracja pewności”; definicja, punktacja i pola bez zmian. Numeracja wersji: decyzje z 18.10 i 25.10 dostają osobne numery (1.0.2, 1.0.3) zamiast wpisów „w ramach 1.0.1”; karty Benchmarku 02 zachowują oznaczenie 1.0.1. **Sprostowanie (2026-12-14, issue #3):** do 14.12.2026 wpis uzasadniał to tym, że „zasady punktacji od tej wersji nie uległy zmianie”; to zdanie było nieścisłe — reguły oceny zmieniały się po 1.0.1 (1.0.2–1.0.3, rejestr B1–B12). Karty zachowują historyczne oznaczenia z opisu (1.0, 1.0.1 albo 1.0.1+B1–B7); żadne z nich nie podaje pełnego zestawu reguł zastosowanych przy przeglądzie.
 
 - **1.0.3 (2026-10-25)** — doprecyzowanie pola `A6_zakres` (miejsce błędu, nie skutek dla punktów; błąd w treści elementu rubryki = rdzeń; S przy zgodnej tezie = poboczne); pole uzupełnione w kartach pilotażu.
 

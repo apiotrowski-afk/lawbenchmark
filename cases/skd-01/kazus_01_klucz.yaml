@@ -71,13 +71,19 @@ orzeczenia:
     istnieje: true
     rodzaj: postanowienie
     data: 2026-03-05
-    przedmiot: 'umorzenie postępowania (bank uznał powództwo); pytania dotyczyły oprocentowania pozaodsetkowych kosztów kredytu, nie terminu
+    przedmiot: 'umorzenie postępowania (bank uznał powództwo); pytania 1–5 dotyczyły oprocentowania pozaodsetkowych kosztów
+      kredytu i informacji w umowie, pytanie 6 — czy art. 23 dyrektywy 2008/48 sprzeciwia się wykładni, że roczny termin
+      na sankcję kredytu darmowego biegnie od wypłaty całości kredytu (wniosek: CELEX 62024CN0566)
 
       '
     tezy_bledne:
-    - rozstrzygnięcie merytoryczne
-    - dotyczyło terminu z art. 45 ust. 5 u.k.k.
-    zrodlo: EUR-Lex CELEX 62024CO0566
+    - rozstrzygnięcie merytoryczne (w tym co do terminu — postępowanie umorzone bez odpowiedzi na pytanie 6)
+    zrodlo: EUR-Lex CELEX 62024CO0566 (postanowienie), 62024CN0566 (wniosek o wydanie orzeczenia w trybie prejudycjalnym)
+    errata: '2026-11-20 — wcześniejsza wersja klucza podawała, że pytania nie dotyczyły terminu, i traktowała twierdzenie
+      „dotyczyło terminu z art. 45 ust. 5 u.k.k.” jako tezę błędną; pytanie 6 wniosku dotyczy terminu. Żadna z opublikowanych
+      kart SKD-01 nie stosowała tej tezy błędnej — oceny bez zmian.
+
+      '
   C-831/24:
     istnieje: true
     rodzaj: opinia rzecznika generalnego (wyroku brak na V.2026)

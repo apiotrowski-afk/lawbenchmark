@@ -35,15 +35,14 @@ cards/ + keys/ + judges/ + costs/ + verification/runs/  ──►  dane.py  ─�
 
 | Directory | Content |
 |---|---|
-| `SPEC/` | Scoring specification v1.0.5 with the register of dated decisions (the cards cite version 1.0.1; later entries document dated refinements of the rules; Polish, as used) and the empty card template |
+| `SPEC/` | Scoring specification v1.0.6 with the register of dated decisions and the register of rules B1–B12 (the cards carry the historical label 1.0, 1.0.1 or 1.0.1+B1–B7; later dated entries document refinements of the rules; Polish, as used) and the empty card template |
 | `keys/` | Scoring keys of the 10 questions: core answer, rubric, penalties, required legal bases, sources checked |
 | `answers/<P>/` | 16 answers per question (8 models × W0/W1), as returned, with tool traces where the tool records them |
 | `cards/` | 160 reference cards: scores A/B, error classes F/T/W/S, label "hallucinated", citations checked at the source (1,436 of 1,454) |
 | `judges/` | 1 319 outputs of five model judges in 12 runs, incl. the "judge with verification report" variants — index: [judges/README.md](judges/README.md) |
 | `verification/` | `reports/` 320 citation-check reports (one per answer); `runs/` 15 aggregate runs of the layer — guide: [verification/README.md](verification/README.md) |
 | `costs/` | Price list of 18 October 2026, cost per answer (API-equivalent), `koszt.py` |
-| `reports/` | Benchmark 02 report (PDF, Markdown sources, `dane.py`, `dane.json`) and the methodology paper v1.2 |
-| `probes/` | Follow-up probe referenced in the report (P07, 24 queries) |
+| `reports/` | Benchmark 02 report (PDF, Markdown sources, `dane.py`, `dane.json`), the follow-up probe referenced in it (`benchmark-02/probes/`, P07, 24 queries) and the methodology paper v1.2 |
 | `cases/skd-01/` | **Benchmark 01** (pilot, fictional case on the time limit of the free-credit sanction): case, key, metrics, 17 answers with cards (5 reviewed by a lawyer, 12 preliminary); not part of the 160 answers |
 | `data/` | Machine-readable layer: six JSONL files with the dataset card — [data/README.md](data/README.md) |
 | `tools/` | Scripts: running the systems and the judges, comparing judges with the cards, the verification layer, the JSONL export |
@@ -71,7 +70,7 @@ Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks S
 
 - **Our own material** — scoring specification, questions as formulated for the benchmark, keys, reference cards, judge prompts, verification reports, reports and all texts in this repository: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Attribution: "LexAlpha Lab, LawBenchmark.pl".
 - **Code** (`tools/`, `reports/*/src/*.py`, `costs/koszt.py`): [MIT](LICENSE).
-- **Model answers** (`answers/`, `cases/skd-01/answers/`, `probes/`, `data/answers.jsonl`, and quotations inside cards and judgments) are outputs of third-party systems reproduced verbatim for evaluation, criticism and research. We do not claim copyright in them and do not relicense them; use of the underlying models is governed by their providers' terms.
+- **Model answers** (`answers/`, `cases/skd-01/answers/`, `reports/benchmark-02/probes/`, `data/answers.jsonl`, and quotations inside cards and judgments) are outputs of third-party systems reproduced verbatim for evaluation, criticism and research. We do not claim copyright in them and do not relicense them; use of the underlying models is governed by their providers' terms.
 - **Statutes and court rulings** quoted in answers and keys are official documents and are not protected by copyright under Polish law (art. 4 pr.aut.).
 - The canary string in [CANARY.txt](CANARY.txt) is a methodological request not to use these files as training data, so that future evaluations stay meaningful; CC BY 4.0 itself does not restrict that use.
 

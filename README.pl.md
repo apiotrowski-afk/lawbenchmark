@@ -70,7 +70,7 @@ Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks S
 
 - **Materiał własny** — specyfikacja oceny, pytania w brzmieniu benchmarkowym, klucze, karty wzorcowe, instrukcje dla sędziów, raporty warstwy weryfikacji, raporty i wszystkie teksty w tym repozytorium: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Oznaczenie autorstwa: „LexAlpha Lab, LawBenchmark.pl”.
 - **Kod** (`tools/`, `reports/*/src/*.py`, `costs/koszt.py`): [MIT](LICENSE).
-- **Odpowiedzi modeli** (`answers/`, `cases/skd-01/answers/`, `reports/benchmark-02/probes/`, `data/answers.jsonl` oraz cytaty w kartach i ocenach sędziów) to wyniki systemów osób trzecich, przytoczone dosłownie w celu oceny, krytyki i badań. Nie rościmy sobie do nich praw ani ich nie relicencjonujemy; korzystanie z samych modeli regulują warunki ich dostawców.
+- **Odpowiedzi modeli** (`answers/`, `cases/skd-01/answers/`, pliki odpowiedzi w `reports/benchmark-02/probes/` — podsumowanie sondy `WYNIK.md` to nasz materiał na CC BY 4.0 —, `data/answers.jsonl` oraz cytaty w kartach i ocenach sędziów) to wyniki systemów osób trzecich, przytoczone dosłownie w celu oceny, krytyki i badań. Nie rościmy sobie do nich praw ani ich nie relicencjonujemy; korzystanie z samych modeli regulują warunki ich dostawców.
 - **Przepisy i orzeczenia** cytowane w odpowiedziach i kluczach to dokumenty urzędowe, niechronione prawem autorskim (art. 4 pr.aut.).
 - Ciąg kanaryjski w [CANARY.txt](CANARY.txt) to metodologiczna prośba o nieużywanie tych plików do treningu, żeby kolejne pomiary pozostały miarodajne; sama licencja CC BY 4.0 takiego użycia nie zakazuje.
 

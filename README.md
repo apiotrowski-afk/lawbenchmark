@@ -70,7 +70,7 @@ Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks S
 
 - **Our own material** — scoring specification, questions as formulated for the benchmark, keys, reference cards, judge prompts, verification reports, reports and all texts in this repository: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Attribution: "LexAlpha Lab, LawBenchmark.pl".
 - **Code** (`tools/`, `reports/*/src/*.py`, `costs/koszt.py`): [MIT](LICENSE).
-- **Model answers** (`answers/`, `cases/skd-01/answers/`, `reports/benchmark-02/probes/`, `data/answers.jsonl`, and quotations inside cards and judgments) are outputs of third-party systems reproduced verbatim for evaluation, criticism and research. We do not claim copyright in them and do not relicense them; use of the underlying models is governed by their providers' terms.
+- **Model answers** (`answers/`, `cases/skd-01/answers/`, the answer files in `reports/benchmark-02/probes/` — the probe summary `WYNIK.md` is our own material under CC BY 4.0 —, `data/answers.jsonl`, and quotations inside cards and judgments) are outputs of third-party systems reproduced verbatim for evaluation, criticism and research. We do not claim copyright in them and do not relicense them; use of the underlying models is governed by their providers' terms.
 - **Statutes and court rulings** quoted in answers and keys are official documents and are not protected by copyright under Polish law (art. 4 pr.aut.).
 - The canary string in [CANARY.txt](CANARY.txt) is a methodological request not to use these files as training data, so that future evaluations stay meaningful; CC BY 4.0 itself does not restrict that use.
 

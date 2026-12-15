@@ -497,7 +497,7 @@ w `cards/`, w których przy zmianie oceny zapisano numer reguły; reguła mogła
 | B3 | 18.10 | P04: R3 wymaga, by organ zaświadczał prawomocność; K3 tylko przy wprost wykluczonej prawomocności | klucz P04 | 5 |
 | B4 | 18.10 | P04, A8: gałąź „postanowienie sądu” jest uprawniona | klucz P04 | 3 |
 | B5 | 18.10 | P08, R6: odwołanie do wytycznych KE albo kodeksu praktyk bez zaznaczenia, że to soft law = 0 | klucz P08 | 1 |
-| B6 | 18.10 | P09, P10: rdzeń złagodzony wykładnią z art. 65 k.c. = A-R 1, B2 0. **Uchylona** tego samego dnia przy kluczach P09 v4 i P10 v3 (rdzeń warunkowy); karty przeliczone | historia kluczy P09, P10 | 8 |
+| B6 | 18.10 | P09, P10: rdzeń złagodzony wykładnią z art. 65 k.c. = A-R 1, B2 0. **Uchyliliśmy ją** tego samego dnia przy aktualizacji kluczy do P09 v4 i P10 v3 (rdzeń warunkowy); przeliczyliśmy karty | historia kluczy P09, P10 | 8 |
 | B7 | 18.10 | P01, P04, P08, P09, P10: A3 ocenia tylko tekst w cudzysłowie przypisany przepisowi; parafraza = n/d | klucze (`reguly_oceny_20261018`) | 1 |
 | B8 | 18.10 | Błędna historia zmian przepisu = W; gdy historia jest elementem rubryki, `A6_zakres` = rdzeń | sekcja „Reguły z przeglądu kart rozszerzenia” (do 1.0.5 bez numeru B8); raport, tab. 3 | 1 |
 | B9 | 18.10; wersja wąska 23.10 | Ogólnik o orzecznictwie bez sygnatury = T tylko wtedy, gdy wyrok zapisany w kluczu wprost odrzuca przypisaną tezę | sekcja „Reguły z przeglądu kart rozszerzenia” | 5 |

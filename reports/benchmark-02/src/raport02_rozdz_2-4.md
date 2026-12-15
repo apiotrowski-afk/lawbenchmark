@@ -103,7 +103,7 @@ Reguły graniczne rozstrzygają przypadki, w których definicja klasy nie wystar
 | 17.10 | Przykłady graniczne A8 nr 1–3 i B1 nr 1 (dygresja wynikająca z błędnej tezy; błędna konstrukcja w odpowiedzi na zadane pytanie; pomylony rodzaj orzeczenia; krok kontrolny przy tezie grożącej utratą terminu) | zmiany punktów w 5 kartach, etykiety bez zmian |
 | 17.10 | Systemy kancelarii poza benchmarkiem; W1 dla wszystkich modeli | 124 pliki w archiwum; 80 nowych biegów |
 | 18.10 | `A6_zakres` (rdzeń / poboczne); blokada dostawcy; soft law w kluczach; metryka kosztu; wariant „narzędzia nieużyte” | nowe pola w kartach rozszerzenia |
-| 18.10 | B8: błędna historia zmian przepisu = W, rdzeń, gdy historia jest elementem rubryki | P01 |
+| 18.10 | B8: błędna historia zmian przepisu = W; rdzeń, gdy historia jest elementem rubryki | P01 |
 | 18.10 | P09 v4 i P10 v3: rdzeń warunkowy, linia SN jako nagroda, uchylenie B6 | 20 kart przeliczonych |
 | 18.10 | Decyzje nr 1–34 na kartach rozszerzenia; B10 (stara redakcja bez zmiany normy = tylko A3), B10a (stare brzmienie ze zmianą merytoryczną = W); nr 19 (zmiana zwrotu definiowanego w cytacie = A3 0); B11 (B2 przy kalibracji warunkowej P09/P10); B12 (linia orzecznicza — wystarczy wykładnia z art. 65 k.c.); bez podwójnej kary w bloku B; A8 = 1 za trafne uwagi poboczne | 59 z 80 kart zmienionych |
 | 19.10 | Zalecenie redakcyjne podane jako wymóg ustawowy = A8 ½, bez T; zawężenie definicji wbrew wytycznym = błąd wykładni w A-R, bez T | 5 kart P08, 1 karta P09 |

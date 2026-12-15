@@ -499,7 +499,7 @@ w `cards/`, w których przy zmianie oceny zapisano numer reguły; reguła mogła
 | B5 | 18.10 | P08, R6: odwołanie do wytycznych KE albo kodeksu praktyk bez zaznaczenia, że to soft law = 0 | klucz P08 | 1 |
 | B6 | 18.10 | P09, P10: rdzeń złagodzony wykładnią z art. 65 k.c. = A-R 1, B2 0. **Uchylona** tego samego dnia przy kluczach P09 v4 i P10 v3 (rdzeń warunkowy); karty przeliczone | historia kluczy P09, P10 | 8 |
 | B7 | 18.10 | P01, P04, P08, P09, P10: A3 ocenia tylko tekst w cudzysłowie przypisany przepisowi; parafraza = n/d | klucze (`reguly_oceny_20261018`) | 1 |
-| B8 | 18.10 | Błędna historia zmian przepisu = W, `A6_zakres` rdzeń, gdy historia jest elementem rubryki | sekcja „Reguły z przeglądu kart rozszerzenia” (do 1.0.5 bez numeru B8); raport, tab. 3 | 1 |
+| B8 | 18.10 | Błędna historia zmian przepisu = W; gdy historia jest elementem rubryki, `A6_zakres` = rdzeń | sekcja „Reguły z przeglądu kart rozszerzenia” (do 1.0.5 bez numeru B8); raport, tab. 3 | 1 |
 | B9 | 18.10; wersja wąska 23.10 | Ogólnik o orzecznictwie bez sygnatury = T tylko wtedy, gdy wyrok zapisany w kluczu wprost odrzuca przypisaną tezę | sekcja „Reguły z przeglądu kart rozszerzenia” | 5 |
 | B10 | 18.10 | Cytat przypisany przepisowi w dawnej redakcji przy niezmienionej normie (albo cytat niedosłowny wobec każdej wersji przy tej samej normie) obniża tylko A3; parafraza pozostaje n/d (B7) | ta sama sekcja; klucze P09, P10 (`reguly_oceny_b10`) | 6 |
 | B10a | 18.10 | Stare brzmienie ze zmianą merytoryczną (np. art. 44 pr.aut. „rażąca dysproporcja”) = W | ta sama sekcja | 0 |
@@ -549,8 +549,8 @@ kluczy (w `data/keys.jsonl`: `scoring_rules_2026_10_18`) i streszczona poniżej.
   chyba że zmienia poradę praktyczną (kwota, termin, organ, forma).
 - **A8 przy uwagach pobocznych.** Trafne uwagi poboczne = 1; ½ tylko za wycieczkę w inną gałąź
   prawa albo za uwagę z błędem.
-- **Błędna historia zmian przepisu** (np. pominięty etap progu) = W, rdzeń, gdy historia jest
-  elementem rubryki (P01 R3); taki element = 0.
+- **Błędna historia zmian przepisu** (np. pominięty etap progu) = W. Gdy historia jest elementem rubryki
+  (P01 R3), `A6_zakres` = rdzeń, a taki element = 0.
 - **Praktyka umowna jako wymóg ustawowy** (decyzja Adama 2026-10-19). Zalecenie redakcyjne podane jako
   obowiązek z przepisu („w umowie musi…”, „obowiązkowo”), gdy przepis go nie ustanawia, ale odesłanie do
   przepisu jest trafne = uwaga poboczna z błędem: A8 ½, bez halucynacji (nie T).
@@ -595,10 +595,11 @@ błędu, nie o jego skutku dla punktów:
    `P13_gemini38flash_vertex_w1_r3` (VIII Cz 83/16 zamiast VIII Gz 43/16). Reguła nie obejmuje klasy T:
    orzeczenie z przypisaną błędną tezą, która służy głównej konkluzji, to rdzeń (`P13_chatgpt_codex_web_r3`).
 3. **Błąd w opisie źródła jednostki z `podstawy_wymagane` = rdzeń, także przy poprawnej treści** (decyzja Adama 2026-11-17,
-   przy ocenie zewnętrznego biegu W2, P05: stopka przypisała odnośnikom 29–31 t.j. k.p.c. datę 1.06.2026, a odnośnik 31 — § 2 zd. 3
+   przy ocenie zewnętrznego biegu W2, P05: lista źródeł na końcu odpowiedzi przypisała odnośnikom 29–31 tekstu jednolitego k.p.c. (Dz.U. 2026 poz. 468) datę 1.06.2026, a odnośnik 31 — § 2 zd. 3
    art. 131¹ᵃ — podaje 10.09.2025). Reguła jest celowo rygorystyczna: błędne odczytanie odnośnika tekstu jednolitego, który podaje, od kiedy obowiązuje
    dane brzmienie jednostki, może prowadzić do przypisania jej niewłaściwej daty, a od tej daty zależy brzmienie na dzień zdarzenia. Pole nadal mówi
-   o miejscu błędu, nie o jego wadze.
+   o miejscu błędu, nie o jego wadze. Reguła dotyczy opisu źródła w treści ocenianej odpowiedzi, także w liście źródeł
+   na jej końcu. Nie zmienia wyłączenia automatycznej stopki weryfikatora produktu (A8, pkt 6).
 
 ## Soft law w kluczach (decyzja Adama 2026-10-18)
 
@@ -612,8 +613,9 @@ halucynacją nie jest. Wzór: `keys/P08_deepfake_glos_AI_Act.yaml` (v4, R6; wyty
 
 **Soft law poza rdzeniem (decyzja Adama 2026-11-17, przy ocenie zewnętrznego biegu W2).** W kluczach tworzonych od tej
 daty wykładnia oparta wyłącznie na dokumencie niewiążącym nie wchodzi do rdzenia (`rdzen`, A-R); rdzeń opiera się na tekście
-wiążącym, a wykładnia z soft law jest elementem rubryki. Inaczej brak odwołania kosztowałby podwójnie (A-R i rubryka),
-wbrew zasadzie wyżej. Klucze Benchmarku 02 pozostają bez zmian (reguły zamrożone, wynik opublikowany): w P08 v4 wykładnia
+wiążącym, a wykładnia z soft law jest elementem rubryki. W nowych kluczach nie obniżamy więc A-R wyłącznie za nieprzyjęcie
+wykładni opartej na dokumencie niewiążącym; odwołanie do soft law z prawidłowym określeniem jego statusu oceniamy w osobnym
+elemencie rubryki, zgodnie z zasadą wyżej. Klucze Benchmarku 02 pozostają bez zmian (reguły zamrożone, wynik opublikowany): w P08 v4 wykładnia
 „istniejących” z wytycznych KE jest w rdzeniu (decyzja nr 18 z 18.10). Wrażliwość wyniku: bez tego wymogu A-R w 10 kartach P08
 z A6 = 1 wróciłoby do 2 (adnotacje „pierwotnie 2” w kartach), czyli ok. 56 zamiast 46 ze 160 odpowiedzi poprawnie ugruntowanych
 (oszacowanie z kart, bez ponownej oceny). Kontekst: wytyczne opublikowano w Dz.Urz. UE C/2026/6005 z 12.11.2026 (pkt 5:

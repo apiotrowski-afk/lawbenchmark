@@ -47,7 +47,7 @@ doc = doc[doc.find("\n"):]
 AUT = re.search(r"\*\*Autorzy:\*\*\s*(.+)", doc)
 AUTORZY = AUT.group(1).strip() if AUT else ""
 doc = re.sub(r"\*\*Autorzy:\*\*.*\n", "", doc)
-KOMENTARZ_AUT = ""  # współautor potwierdzony przez Adama 2026-10-25
+KOMENTARZ_AUT = ""
 LOGO_W = "data:image/png;base64," + base64.b64encode(open(f"{SP}/lx_logo_white.png", "rb").read()).decode()
 LOGO_D = "data:image/png;base64," + base64.b64encode(open(f"{SP}/lx_logo_dark.png", "rb").read()).decode()
 

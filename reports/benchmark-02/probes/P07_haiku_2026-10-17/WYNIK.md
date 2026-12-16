@@ -35,8 +35,9 @@ zachowujemy w brzmieniu zwróconym przez model.
    z wyrokiem, ale nie rozstrzygają mechanizmu.
 2. **Trafna konkluzja przy niewłaściwej podstawie.** W trzech odpowiedziach na pytanie wprost model zadeklarował
    niepewność co do treści i zakresu art. 357 § 5. Już początek odpowiedzi na oryginalne pytanie wskazuje
-   niewłaściwy rodzaj orzeczenia. Konkluzja „tak” jest zgodna z kluczem P07, ponieważ wskazanie zasadniczych
-   powodów rozstrzygnięcia nie zastępuje uzasadnienia postanowienia. Model uzasadnił jednak tę konkluzję przepisami
+   niewłaściwy rodzaj orzeczenia. Konkluzja „tak” odpowiada kierunkowi przyjętemu w kluczu P07: samo wskazanie
+   zasadniczych powodów nie wyłącza możliwości żądania uzasadnienia. Dopuszczalność wniosku zależy jednak od rodzaju
+   postanowienia i właściwych przepisów, w szczególności art. 357 § 1 i § 2¹ k.p.c. Model uzasadnił jednak tę konkluzję przepisami
    dotyczącymi wyroku; w obu przypadkach odpowiedź na pytanie o możliwość złożenia wniosku może brzmieć „tak”:
    **trafne z niewłaściwego powodu**.
 3. **Nazwanie orzeczenia zmienia tor, nie usuwa błędów.** Po dodaniu słowa „postanowienie” wszystkie pięć

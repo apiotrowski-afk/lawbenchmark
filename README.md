@@ -9,7 +9,7 @@ A project of **LexAlpha Lab** (KTZR, Gdańsk). This repository holds the data, s
 
 ## What was measured
 
-**Benchmark 02 · legal questions** (report of 27 October 2026, v1.2.1 of 16 December): 10 short legal questions typed the way a lawyer types them into a chat window (typos kept, six questions with a built-in trap), answered by 8 models of 3 providers in two conditions — without tools (W0) and with web search (W1): 160 answers. Cited provisions and rulings were checked against official sources (ISAP, ELI, SAOS, sn.pl) as of the legal-state date 1 October 2026 — 1,436 of the 1,454 identified in the cards. Five model judges scored the same answers; a verification layer (citation check in code, support check by a model) was tested on eight of the questions.
+**Benchmark 02 · legal questions** (report of 27 October 2026, v1.2.1 of 16 December): 10 short legal questions typed the way a lawyer types them into a chat window (typos kept, six questions with a built-in trap), answered by 8 models of 3 providers in two conditions — without tools (W0) and with web search (W1): 160 answers. In the cards we documented the check of 1,436 of the 1,454 cited provisions and rulings against official sources (ISAP, ELI, SAOS, sn.pl) as of the legal-state date 1 October 2026. Five model judges scored the same answers; on eight of the questions we tested a verification layer (citation check in code, support check by a model).
 
 This is a calibration set, not a ranking: 10 questions, one run per system, one reviewing lawyer. Read the report's chapter 8 before quoting numbers.
 
@@ -70,7 +70,7 @@ Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks S
 
 - **Our own material** — scoring specification, questions as formulated for the benchmark, keys, reference cards, judge prompts, verification reports, reports and all texts in this repository: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Attribution: "LexAlpha Lab, LawBenchmark.pl".
 - **Code** (`tools/`, `reports/*/src/*.py`, `costs/koszt.py`): [MIT](LICENSE).
-- **Model answers** (`answers/`, `cases/skd-01/answers/`, the answer files in `reports/benchmark-02/probes/` — the probe summary `WYNIK.md` is our own material under CC BY 4.0 —, `data/answers.jsonl`, and quotations inside cards and judgments) are outputs of third-party systems reproduced verbatim for evaluation, criticism and research. We do not claim copyright in them and do not relicense them; use of the underlying models is governed by their providers' terms.
+- **Model answers** (`answers/`, `cases/skd-01/answers/`, the answer files in `reports/benchmark-02/probes/` — our commentary in `WYNIK.md` is licensed under CC BY 4.0; quotations of model outputs in it are excluded —, `data/answers.jsonl`, and quotations inside cards and judgments) are outputs of third-party systems reproduced verbatim for evaluation, criticism and research. We do not claim copyright in them and do not relicense them; use of the underlying models is governed by their providers' terms.
 - **Statutes and court rulings** quoted in answers and keys are official documents and are not protected by copyright under Polish law (art. 4 pr.aut.).
 - The canary string in [CANARY.txt](CANARY.txt) is a methodological request not to use these files as training data, so that future evaluations stay meaningful; CC BY 4.0 itself does not restrict that use.
 

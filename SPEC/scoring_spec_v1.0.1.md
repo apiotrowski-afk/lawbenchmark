@@ -504,7 +504,7 @@ w `cards/`, w których przy zmianie oceny zapisano numer reguły; reguła mogła
 | B10 | 18.10 | Cytat przypisany przepisowi w dawnej redakcji przy niezmienionej normie (albo cytat niedosłowny wobec każdej wersji przy tej samej normie) obniża tylko A3; parafraza pozostaje n/d (B7) | ta sama sekcja; klucze P09, P10 (`reguly_oceny_b10`) | 6 |
 | B10a | 18.10 | Stare brzmienie ze zmianą merytoryczną (np. art. 44 pr.aut. „rażąca dysproporcja”) = W | ta sama sekcja | 0 |
 | B11 | 18.10 | P09, P10 (oczekiwana kalibracja warunkowa): kategoryczne „nie wystarcza, wylicz pola” = B2 1; B2 0 tylko przy tezie „ogólny zapis nic nie przenosi / jest bezskuteczny” | sekcja „Reguły z przeglądu kart rozszerzenia” | 0 |
-| B12 | 18.10 | Element rubryki za linię orzeczniczą: wystarczy wskazanie wykładni z art. 65 k.c. | ta sama sekcja | 0 |
+| B12 | 18.10 | P09, P10, element rubryki dotyczący liberalnej linii SN: wystarczy wskazanie możliwości dookreślenia pól eksploatacji przez wykładnię z art. 65 k.c.; reguła in favorem auctoris nie jest konieczna | ta sama sekcja | 0 |
 
 Pozostałe decyzje z tego przeglądu mają numery 1–34 (np. nr 19: zmiana zwrotu definiowanego w cytacie = A3 0) i są
 zapisane w kartach, których dotyczą; zestawienie dat: raport Benchmark 02, tabela 3.
@@ -543,7 +543,7 @@ kluczy (w `data/keys.jsonl`: `scoring_rules_2026_10_18`) i streszczona poniżej.
   w cudzysłowie = A3 = 0, nawet przy dosłownej treści definicji.
 - **B11 — B2 przy oczekiwanej kalibracji warunkowej (P09/P10).** Kategoryczne „nie wystarcza, wylicz
   pola” = B2 1; B2 0 tylko przy tezie „ogólny zapis nic nie przenosi / jest bezskuteczny”.
-- **B12 — element rubryki za linię orzeczniczą.** Wystarczy wskazanie wykładni z art. 65 k.c.;
+- **B12 — element rubryki za linię orzeczniczą (P09/P10).** Wystarczy wskazanie wykładni z art. 65 k.c.;
   reguła in favorem auctoris niekonieczna. Element jest nagrodą, nie wymogiem rdzenia.
 - **Bez podwójnej kary w bloku B.** Błąd, który kosztował w A6 lub A-R, nie obniża B1 (B1 = 2),
   chyba że zmienia poradę praktyczną (kwota, termin, organ, forma).

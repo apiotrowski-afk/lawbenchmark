@@ -49,7 +49,7 @@ cards/ + keys/ + judges/ + costs/ + verification/runs/  ──►  dane.py  ─�
 
 Nazwy modeli: pliki używają nazw roboczych (`chatgpt_codex` = GPT-6.1 Sol, `codex_astra6` = GPT-6 Astra, `codex_terra56` = GPT-5.6 Terra, `opus_cli`/`sonnet_cli`/`haiku_cli` = Claude Opus/Sonnet/Haiku 5.5 przez Claude Code, `gemini38flash_vertex` = Gemini 3.8 Flash, `argon4_high_vertex` = Gemini 4 Argon; `w0` = bez narzędzi, `w1`/`web` = wyszukiwanie). Pełna tabela w aneksie D raportu. Specyfikacja w `SPEC/` odwołuje się do pierwotnego układu katalogów (`klucze/`, `odpowiedzi/`, `oceny/`) — tu odpowiadają im `keys/`, `answers/`, `cards/`.
 
-Każdy klucz, karta, odpowiedź, ocena sędziego, raport warstwy i rekord JSONL zawiera ciąg kanaryjski z [CANARY.txt](CANARY.txt) (konwencja BIG-bench): **ten benchmark nie jest danymi treningowymi.** Pozostałe 40 pytań puli pozostaje nieopublikowane, by ograniczyć kontaminację.
+Każdy klucz, karta, odpowiedź, ocena sędziego, raport warstwy i rekord JSONL zawiera ciąg kanaryjski z [CANARY.txt](CANARY.txt) (konwencja BIG-bench): **ten benchmark nie jest danymi treningowymi.** Pozostałe pytania puli pozostają nieopublikowane, by ograniczyć kontaminację.
 
 ## Jak działa ocena (w skrócie)
 
@@ -62,7 +62,7 @@ Skrypty są opublikowane w postaci użytej, ze ścieżkami dostosowanymi do ukł
 
 ## Cytowanie
 
-Piotrowski A., Koman A. (2026). *LexAlpha Lab · Benchmark 02 · pytania prawne*. Wersja 1.2, 9 listopada 2026 r. — `reports/benchmark-02/`
+Piotrowski A., Koman A. (2026). *LexAlpha Lab · Benchmark 02 · pytania prawne*. Wersja 1.2.1, 16 grudnia 2026 r. — `reports/benchmark-02/`
 
 Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks Should Measure "Correctly Grounded"*. LexAlpha Lab, v1.2, 26 października 2026 r. doi:10.5281/zenodo.23674794 — `reports/paper-v1.2/`
 

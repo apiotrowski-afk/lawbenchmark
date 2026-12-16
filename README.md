@@ -49,7 +49,7 @@ cards/ + keys/ + judges/ + costs/ + verification/runs/  ──►  dane.py  ─�
 
 Model names: the files use working names (`chatgpt_codex` = GPT-6.1 Sol, `codex_astra6` = GPT-6 Astra, `codex_terra56` = GPT-5.6 Terra, `opus_cli`/`sonnet_cli`/`haiku_cli` = Claude Opus/Sonnet/Haiku 5.5 via Claude Code, `gemini38flash_vertex` = Gemini 3.8 Flash, `argon4_high_vertex` = Gemini 4 Argon; `w0` = no tools, `w1`/`web` = web search). The full mapping is in appendix D of the report.
 
-Every key, card, answer, judge output, verification report and JSONL record carries the canary string from [CANARY.txt](CANARY.txt) (BIG-bench convention): **this benchmark is not training data.** The remaining 40 questions of the pool stay unpublished to limit contamination.
+Every key, card, answer, judge output, verification report and JSONL record carries the canary string from [CANARY.txt](CANARY.txt) (BIG-bench convention): **this benchmark is not training data.** The remaining questions of the pool stay unpublished to limit contamination.
 
 ## How the scoring works (short)
 
@@ -62,7 +62,7 @@ Scripts are published as used, with paths adapted to this repository's layout (1
 
 ## Citation
 
-Piotrowski A., Koman A. (2026). *LexAlpha Lab · Benchmark 02 · pytania prawne*. Version 1.2, 9 November 2026. — `reports/benchmark-02/`
+Piotrowski A., Koman A. (2026). *LexAlpha Lab · Benchmark 02 · pytania prawne*. Version 1.2.1, 16 December 2026. — `reports/benchmark-02/`
 
 Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks Should Measure "Correctly Grounded"*. LexAlpha Lab, v1.2, 26 October 2026. doi:10.5281/zenodo.23674794 — `reports/paper-v1.2/`
 

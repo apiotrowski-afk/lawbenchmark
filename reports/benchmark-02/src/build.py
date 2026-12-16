@@ -20,7 +20,7 @@ OUT = os.path.dirname(SP)
 sys.path.insert(0, SP)
 import dane  # noqa: E402  (liczy wszystko przy imporcie i sprawdza zgodność z zestawienie_tier.py)
 
-DATA = "wersja 1.2 · 9.11.2026"
+DATA = "wersja 1.2.1 · 16.12.2026"
 RUNHEAD = "LEXALPHA LAB &nbsp;/&nbsp; BENCHMARK 02 · PYTANIA PRAWNE"
 L = dane.LICZBY
 

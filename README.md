@@ -9,7 +9,7 @@ A project of **LexAlpha Lab** (KTZR, Gdańsk). This repository holds the data, s
 
 ## What was measured
 
-**Benchmark 02 · legal questions** (report of 27 October 2026, v1.2 of 9 November): 10 short legal questions typed the way a lawyer types them into a chat window (typos kept, six questions with a built-in trap), answered by 8 models of 3 providers in two conditions — without tools (W0) and with web search (W1): 160 answers. Cited provisions and rulings were checked against official sources (ISAP, ELI, SAOS, sn.pl) as of the legal-state date 1 October 2026 — 1,436 of the 1,454 identified in the cards. Five model judges scored the same answers; a verification layer (citation check in code, support check by a model) was tested on eight of the questions.
+**Benchmark 02 · legal questions** (report of 27 October 2026, v1.2.1 of 16 December): 10 short legal questions typed the way a lawyer types them into a chat window (typos kept, six questions with a built-in trap), answered by 8 models of 3 providers in two conditions — without tools (W0) and with web search (W1): 160 answers. Cited provisions and rulings were checked against official sources (ISAP, ELI, SAOS, sn.pl) as of the legal-state date 1 October 2026 — 1,436 of the 1,454 identified in the cards. Five model judges scored the same answers; a verification layer (citation check in code, support check by a model) was tested on eight of the questions.
 
 This is a calibration set, not a ranking: 10 questions, one run per system, one reviewing lawyer. Read the report's chapter 8 before quoting numbers.
 

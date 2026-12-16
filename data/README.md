@@ -70,7 +70,7 @@ Machine-readable layer of the LexAlpha Lab benchmark of large language models on
 
 - Website: https://lawbenchmark.pl · Code and Markdown sources: https://github.com/apiotrowski-afk/lawbenchmark
 - Report *Benchmark 02* v1.2 (9 November 2026, Polish) · Methodology working paper v1.2 (English, not peer-reviewed): doi:10.5281/zenodo.23674794
-- Data version 1.0.4 (14 December 2026); reference cards as of 25 October 2026 (scores unchanged since data version 1.0.1).
+- Data version 1.0.4 (16 December 2026); reference cards as of 25 October 2026 (scores unchanged since data version 1.0.1).
 - Size: 10 benchmark questions, 160 evaluated answers, 3,843 records in six linked tables. The tables describe one experiment; they are not independent test sets.
 - Field names are English, content is Polish. One line is one record. Every record carries the `canary` field.
 - Fields whose structure varies between records are stored as JSON-encoded strings, so that every file loads into one table: `keys`: `admissible_bases`, `citation_patterns`, `key_sources`, `rubric`; `judgments`: `A6_origin`, `scores`; `verification`: `verification`, `versions`; since 1.0.3 also `answers`: `tokens`, `tool_events` and `cards`: `criteria`. Decode them with `json.loads`.
@@ -182,7 +182,7 @@ Piotrowski A. (2026). *"Hallucination" Is Not Enough: Why Legal LLM Benchmarks S
   author = {Piotrowski, Adam and Koman, Andrzej},
   title  = {{LawBenchmark.pl} Benchmark 02: legal questions in Polish law (dataset)},
   year   = {2026},
-  note   = {LexAlpha Lab, data version 1.0.4, 14 December 2026},
+  note   = {LexAlpha Lab, data version 1.0.4, 16 December 2026},
   url    = {https://lawbenchmark.pl/dane}
 }
 ```

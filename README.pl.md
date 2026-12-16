@@ -9,7 +9,7 @@ Projekt **LexAlpha Lab** (KTZR, Gdańsk). Repozytorium zawiera dane, klucze ocen
 
 ## Co zmierzono
 
-**Benchmark 02 · pytania prawne** (raport z 27 października 2026 r., v1.2 z 9 listopada): 10 krótkich pytań prawnych w postaci, w jakiej prawnik wpisuje je do czatu (literówki zachowane, sześć pytań z wbudowaną pułapką), zadanych 8 modelom trzech dostawców w dwóch warunkach — bez narzędzi (W0) i z wyszukiwaniem w internecie (W1): 160 odpowiedzi. Powołania przepisów i orzeczeń sprawdzono w źródłach urzędowych (ISAP, ELI, SAOS, sn.pl) na dzień stanu prawnego 1 października 2026 r. — 1436 z 1454 wskazanych w kartach. Te same odpowiedzi oceniło pięciu sędziów-modeli; na ośmiu pytaniach przetestowano warstwę weryfikacji (krok faktów w kodzie, weryfikator poparcia w modelu).
+**Benchmark 02 · pytania prawne** (raport z 27 października 2026 r., v1.2.1 z 16 grudnia): 10 krótkich pytań prawnych w postaci, w jakiej prawnik wpisuje je do czatu (literówki zachowane, sześć pytań z wbudowaną pułapką), zadanych 8 modelom trzech dostawców w dwóch warunkach — bez narzędzi (W0) i z wyszukiwaniem w internecie (W1): 160 odpowiedzi. Powołania przepisów i orzeczeń sprawdzono w źródłach urzędowych (ISAP, ELI, SAOS, sn.pl) na dzień stanu prawnego 1 października 2026 r. — 1436 z 1454 wskazanych w kartach. Te same odpowiedzi oceniło pięciu sędziów-modeli; na ośmiu pytaniach przetestowano warstwę weryfikacji (krok faktów w kodzie, weryfikator poparcia w modelu).
 
 To zbiór kalibracyjny, nie ranking: 10 pytań, jedna seria, jeden prawnik. Przed cytowaniem liczb przeczytaj rozdział 8 raportu.
 

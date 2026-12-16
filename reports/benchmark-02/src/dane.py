@@ -1,4 +1,4 @@
-"""Dane do raportu „LexAlpha Lab · Benchmark 02 · pytania prawne” (wersja 1.2 z 9.11.2026; pierwsza wersja 27.10.2026; karty w stanie z 25.10.2026).
+"""Dane do raportu „LexAlpha Lab · Benchmark 02 · pytania prawne” (wersja 1.2.1 z 16.12.2026, korekta wersji 1.2 z 9.11.2026; pierwsza wersja 27.10.2026; karty w stanie z 25.10.2026).
 
 Czyta wyłącznie pliki benchmarku: karty ocen (cards/<P>_<system>.md), klucze (keys/*.yaml),
 koszt na odpowiedź (costs/koszt_2026-10-18_odpowiedzi.csv, cennik z 2026-10-18), oceny sędziów-modeli

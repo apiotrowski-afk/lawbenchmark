@@ -35,7 +35,7 @@ cards/ + keys/ + judges/ + costs/ + verification/runs/  ──►  dane.py  ─�
 
 | Directory | Content |
 |---|---|
-| `SPEC/` | Scoring specification v1.0.6 with the register of dated decisions and the register of rules B1–B12 (the cards carry the historical label 1.0, 1.0.1 or 1.0.1+B1–B7; later dated entries document refinements of the rules; Polish, as used) and the empty card template |
+| `SPEC/` | Scoring specification v1.0.7 with the register of dated decisions and the register of rules B1–B12 (the cards carry the historical label 1.0, 1.0.1 or 1.0.1+B1–B7; later dated entries document refinements of the rules; Polish, as used) and the empty card template |
 | `keys/` | Scoring keys of the 10 questions: core answer, rubric, penalties, required legal bases, sources checked |
 | `answers/<P>/` | 16 answers per question (8 models × W0/W1), as returned, with tool traces where the tool records them |
 | `cards/` | 160 reference cards: scores A/B, error classes F/T/W/S, label "hallucinated", citations checked at the source (1,436 of 1,454) |

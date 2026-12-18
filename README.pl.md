@@ -35,7 +35,7 @@ cards/ + keys/ + judges/ + costs/ + verification/runs/  ──►  dane.py  ─�
 
 | Katalog | Zawartość |
 |---|---|
-| `SPEC/` | Specyfikacja oceny v1.0.6 z rejestrem decyzji i rejestrem reguł B1–B12 (karty podają historyczne oznaczenie 1.0, 1.0.1 albo 1.0.1+B1–B7; późniejsze wpisy z datami dokumentują doprecyzowania reguł; w postaci użytej) i pusty szablon karty |
+| `SPEC/` | Specyfikacja oceny v1.0.7 z rejestrem decyzji i rejestrem reguł B1–B12 (karty podają historyczne oznaczenie 1.0, 1.0.1 albo 1.0.1+B1–B7; późniejsze wpisy z datami dokumentują doprecyzowania reguł; w postaci użytej) i pusty szablon karty |
 | `keys/` | Klucze 10 pytań: rdzeń, rubryka, kary, podstawy wymagane, źródła sprawdzone |
 | `answers/<P>/` | 16 odpowiedzi na pytanie (8 modeli × W0/W1), tak jak zwrócił je system, ze śladem narzędzi tam, gdzie narzędzie go zapisuje |
 | `cards/` | 160 kart wzorcowych: punkty A/B, klasy błędów F/T/W/S, etykieta „halucynacja”, powołania sprawdzone u źródła (1436 z 1454) |

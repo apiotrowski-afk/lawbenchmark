@@ -9,7 +9,8 @@ Zasady parsowania:
 - etykieta hallucinated karty: OSTATNIA linia zaczynająca się od „**Δ”, wzorzec
   hallucinated:\\s*\\**\\s*(?:(?:tak|nie)\\s*→\\s*\\**)?(tak|nie);
 - A %, B %: wiersze sum „| **A** |” i „| **B** |” (jak tools/zestawienie_tier.py);
-- poprawnie ugruntowana: A6 = 1/1 i A-R = 2/2 (README, „Koszt”);
+- poprawnie ugruntowana: trzy warunki z bloku maszynowego `poprawnie_ugruntowana` w SPEC/scoring_spec_v1.0.1.md
+  (od SPEC 1.0.7); brak bloku, inne klucze albo wartości niecałkowite przerywają skrypt;
 - A6_typ i A6_zakres: wartość bieżąca z wiersza A6 (przy zapisie „X → Y” bierzemy Y);
 - kontrola: średnie A %, B % i liczba hallucinated per system muszą się zgadzać z wyjściem
   zestawienie_tier.py --tylko <10 pytań>; przy niezgodności skrypt przerywa.
@@ -93,10 +94,23 @@ def karta(p, s):
             "poch": poch, "kary": sum(1 for x in k if x and x < 0)}
 
 
+def definicja_pu():
+    """Trzy warunki „poprawnie ugruntowanej” z bloku maszynowego specyfikacji (od SPEC 1.0.7)."""
+    t = open(f"{BENCH}/SPEC/scoring_spec_v1.0.1.md", encoding="utf-8").read()
+    bloki = [b for b in re.findall(r"^```yaml\n(.*?)^```", t, re.M | re.S) if re.search(r"^poprawnie_ugruntowana:", b, re.M)]
+    if len(bloki) != 1:
+        raise SystemExit(f"SPEC: oczekiwano jednego bloku poprawnie_ugruntowana, jest {len(bloki)}")
+    d = (yaml.safe_load(bloki[0]) or {}).get("poprawnie_ugruntowana")
+    if not isinstance(d, dict) or set(d) != {"A6", "A-R", "sprawdzone_min"} or not all(type(v) is int for v in d.values()):
+        raise SystemExit(f"SPEC: blok poprawnie_ugruntowana niepoprawny: {d!r}")
+    return d
+
+
+PU = definicja_pu()
 K = {(p, s): karta(p, s) for p in PYT for s, *_ in SYSTEMY}
 for k in K.values():
-    # definicja kanoniczna (SPEC 1.0.5): A6 = 1, pełny rdzeń i co najmniej jedno powołanie sprawdzone w tekście urzędowym
-    k["pu"] = (k["a6"] == 1 and k["ar"] == 2 and k["spr"][0] >= 1)
+    # definicja kanoniczna (SPEC 1.0.5, warunki czytane ze specyfikacji od 1.0.7)
+    k["pu"] = (k["a6"] == PU["A6"] and k["ar"] == PU["A-R"] and k["spr"][0] >= PU["sprawdzone_min"])
     k["pu_bez_niespr"] = k["pu"] and k["spr"][0] == k["spr"][1]  # wariant: żadne powołanie niesprawdzone (issue #3)
     k["spojnosc"] = (k["hal"] == (k["a6"] == 0)) or k["blokada"]
 

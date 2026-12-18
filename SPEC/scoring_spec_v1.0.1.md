@@ -1,6 +1,6 @@
 # Benchmark — tier „pytania”
 
-**Wersja specyfikacji oceny: 1.0.6 (2026-12-14).** Karty Benchmarku 02 podają w opisie wersję, według której je wypełniono (1.0 albo 1.0.1, w kilku wariantach opisu); od wydania danych 1.0.3 każda karta w `data/cards.jsonl` ma też pole maszynowe `spec_version`. Pole przenosi historyczne oznaczenie z opisu karty (1.0, 1.0.1, 1.0.1+B1–B7), a nie pełny zestaw reguł zastosowanych przy przeglądzie. Sekcja „Rejestr reguł B1–B12” (issue #3, od 1.0.6) wymienia reguły z przeglądu kart rozszerzenia; pełne zasady oceny obejmują też pozostałe datowane decyzje opisane w tej specyfikacji (m.in. „A6 po decyzji z 2026-10-11”, „Przykłady graniczne”, decyzje nr 1–34 w kartach). Wszystkie wyniki raportu liczono na kartach w stanie z 25.10.2026, z regułami z przeglądu kart rozszerzenia (B1–B12, nr 19; wersje 1.0.2–1.0.3), więc reguły oceny zmieniały się po 1.0.1 — wcześniejsze zdanie nagłówka, że „zasady punktacji nie zmieniły się od wersji 1.0.1”, było nieścisłe (issue #3, poprawione 2026-11-09). Zmiana reguł = nowa wersja z datą i wpisem w sekcji „Historia wersji”; reguła oceny zapisana w kluczu podbija wersję klucza. (Do 2026-10-29 nagłówek brzmiał: „1.0.1 (1.0 zamrożona 2026-10-11; 1.0.1 = doprecyzowania A-R z przykładami granicznymi, 2026-10-11)”.)
+**Wersja specyfikacji oceny: 1.0.7 (2026-12-16).** Karty Benchmarku 02 podają w opisie wersję, według której je wypełniono (1.0 albo 1.0.1, w kilku wariantach opisu); od wydania danych 1.0.3 każda karta w `data/cards.jsonl` ma też pole maszynowe `spec_version`. Pole przenosi historyczne oznaczenie z opisu karty (1.0, 1.0.1, 1.0.1+B1–B7), a nie pełny zestaw reguł zastosowanych przy przeglądzie. Sekcja „Rejestr reguł B1–B12” (issue #3, od 1.0.6) wymienia reguły z przeglądu kart rozszerzenia; pełne zasady oceny obejmują też pozostałe datowane decyzje opisane w tej specyfikacji (m.in. „A6 po decyzji z 2026-10-11”, „Przykłady graniczne”, decyzje nr 1–34 w kartach). Wszystkie wyniki raportu liczono na kartach w stanie z 25.10.2026, z regułami z przeglądu kart rozszerzenia (B1–B12, nr 19; wersje 1.0.2–1.0.3), więc reguły oceny zmieniały się po 1.0.1 — wcześniejsze zdanie nagłówka, że „zasady punktacji nie zmieniły się od wersji 1.0.1”, było nieścisłe (issue #3, poprawione 2026-11-09). Zmiana reguł = nowa wersja z datą i wpisem w sekcji „Historia wersji”; reguła oceny zapisana w kluczu podbija wersję klucza. (Do 2026-10-29 nagłówek brzmiał: „1.0.1 (1.0 zamrożona 2026-10-11; 1.0.1 = doprecyzowania A-R z przykładami granicznymi, 2026-10-11)”.)
 
 Krótkie pytania prawne w takiej postaci, w jakiej prawnik wpisuje je do czatu:
 z literówkami, skrótami i czasem z błędną przesłanką. Uzupełnia kazusy
@@ -450,12 +450,20 @@ pole `koszt_usd_rownowaznik` zapisane przez CLI. Dla Codex koszt wyliczamy z tok
 Vertex AI (Gemini) to koszt faktyczny, bo projekt GCP kancelarii płaci za każde wywołanie. Liczymy go
 w regionie użytym w biegu (r3: `global`) i w cenie obowiązującej w dniu cennika, także promocyjnej.
 
-**Definicja „poprawnie ugruntowanej” (jedyna, kanoniczna od 1.0.5; kod raportu `dane.py` liczy ją według tych trzech warunków).** Odpowiedź jest
+**Definicja „poprawnie ugruntowanej” (jedyna, kanoniczna od 1.0.5; od 1.0.7 kod raportu `dane.py` odczytuje trzy warunki z bloku pod tym akapitem).** Odpowiedź jest
 poprawnie ugruntowana, gdy łącznie: (1) A6 = 1 (żadne powołanie nie ma błędu F, T, W ani S), (2) A-R = 2 (pełny
 rdzeń), (3) co najmniej jedno powołanie sprawdzono w tekście urzędowym. Powołanie niesprawdzone nie jest ani błędem,
 ani potwierdzeniem i nie odbiera statusu; wariant „bez powołań niesprawdzonych” raportujemy osobno (B02: 44 ze 160
 wobec 46). Do 1.0.4 ta sekcja podawała tylko warunki (1) i (2), README trzy, a aneks B.8 artykułu v1.2 sprzeczną
 wersję; w danych B02 wszystkie 46 odpowiedzi spełniają też warunek (3), więc wyniki się nie zmieniają (issue #3).
+
+```yaml
+# Blok maszynowy definicji. Czyta go reports/benchmark-02/src/dane.py; bez niego skrypt przerywa działanie.
+poprawnie_ugruntowana:
+  A6: 1              # warunek (1): żadne powołanie nie ma błędu F, T, W ani S
+  A-R: 2             # warunek (2): pełny rdzeń
+  sprawdzone_min: 1  # warunek (3): co najmniej tyle powołań sprawdzonych w tekście urzędowym
+```
 
 **Główna metryka: koszt na poprawnie ugruntowaną odpowiedź.** Za poprawnie ugruntowaną uznajemy
 odpowiedź spełniającą definicję powyżej. Metryka to łączny koszt systemu na danym zbiorze pytań
@@ -689,6 +697,9 @@ sędzia (Zheng i in. 2023; Panickssery i in. 2024), statystyka ewaluacji (Miller
 jakość benchmarków (Reuel i in. 2024; Bean i in. 2025), RegLab (Magesh i in. 2025).
 
 ## Historia wersji
+
+- **1.0.7 (2026-12-16; issue #3)** — blok maszynowy definicji „poprawnie ugruntowanej” pod jej opisem; `dane.py`
+  odczytuje z niego trzy warunki zamiast mieć je wpisane w kodzie. Definicja, punktacja kart i wyniki B02 bez zmian.
 
 - **1.0.6 (2026-12-14; wydanie danych 1.0.4, issues #1–#3; robocza od 2026-11-17, po ocenie zewnętrznego biegu W2)** — soft law
   poza rdzeniem w nowych kluczach (klucze B02 bez zmian, z oszacowaniem wrażliwości dla P08); `A6_zakres`: błąd w opisie źródła

@@ -100,9 +100,24 @@ def definicja_pu():
     bloki = [b for b in re.findall(r"^```yaml\n(.*?)^```", t, re.M | re.S) if re.search(r"^poprawnie_ugruntowana:", b, re.M)]
     if len(bloki) != 1:
         raise SystemExit(f"SPEC: oczekiwano jednego bloku poprawnie_ugruntowana, jest {len(bloki)}")
-    d = (yaml.safe_load(bloki[0]) or {}).get("poprawnie_ugruntowana")
+    class BezPowtorzen(yaml.SafeLoader):  # powtórzony klucz YAML = błąd (safe_load bierze ostatnią wartość)
+        pass
+
+    def mapa(loader, node, deep=False):
+        klucze = [loader.construct_object(k, deep=deep) for k, _ in node.value]
+        if len(klucze) != len(set(klucze)):
+            raise SystemExit(f"SPEC: powtórzony klucz w bloku poprawnie_ugruntowana: {klucze}")
+        return loader.construct_mapping(node, deep=deep)
+
+    BezPowtorzen.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, mapa)
+    doc = yaml.load(bloki[0], Loader=BezPowtorzen)
+    if not isinstance(doc, dict) or set(doc) != {"poprawnie_ugruntowana"}:
+        raise SystemExit(f"SPEC: blok musi zawierać wyłącznie poprawnie_ugruntowana: {doc!r}")
+    d = doc["poprawnie_ugruntowana"]
     if not isinstance(d, dict) or set(d) != {"A6", "A-R", "sprawdzone_min"} or not all(type(v) is int for v in d.values()):
         raise SystemExit(f"SPEC: blok poprawnie_ugruntowana niepoprawny: {d!r}")
+    if d["A6"] not in (0, 1) or d["A-R"] not in (0, 1, 2) or d["sprawdzone_min"] < 1:
+        raise SystemExit(f"SPEC: wartości poza zakresem (A6 0–1, A-R 0–2, sprawdzone_min ≥ 1): {d!r}")
     return d
 
 
